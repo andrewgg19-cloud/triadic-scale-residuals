@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "Triadic Scale Residuals: Coordinate Framework, Matrix-Annihilation, and Baryon-Deuterium Test"
+version: "v0.2"
+doi: "10.5281/zenodo.21970935"
+date-released: "2026-08-16"
+authors:
+  - family-names: "German Garcia"
+    given-names: "A."
+type: article
+url: "https://zenodo.org/records/21970935"
+abstract: "A reproducible scale-coordinate analysis using a triadic coordinate, residual diagnostics, network/transport notation, and a CMB/BBN baryon-deuterium numerical test."
+license: "CC-BY-4.0"

@@ -1,0 +1,9 @@
+# Local and generated system files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Temporary working folders
+work/
+tmp/
