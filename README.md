@@ -4,7 +4,7 @@ This repository contains the public release package for:
 
 **Triadic Scale Residuals: Coordinate Framework, Matrix-Annihilation, and Baryon-Deuterium Test**
 
-Author: **German Garcia, A.**  
+Author: **Andrés Germán García**  
 Version: **v0.2**  
 Publication date: **2026-08-16**  
 Zenodo DOI: **10.5281/zenodo.21970935**  
@@ -44,7 +44,7 @@ The result is presented as a candidate regularity with uncertainty limits, not a
 
 ## Citation
 
-German Garcia, A. (2026). *Triadic Scale Residuals: Coordinate Framework, Matrix-Annihilation, and Baryon-Deuterium Test* (Version v0.2). Zenodo. https://doi.org/10.5281/zenodo.21970935
+Germán García, A. (2026). *Triadic Scale Residuals: Coordinate Framework, Matrix-Annihilation, and Baryon-Deuterium Test* (Version v0.2). Zenodo. https://doi.org/10.5281/zenodo.21970935
 
 ## License
 
